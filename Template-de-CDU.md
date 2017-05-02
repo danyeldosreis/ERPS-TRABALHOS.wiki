@@ -1,0 +1,28 @@
+# TITULO
+
+### NOME
+()
+
+### DESCRIÇÃO
+()
+
+### ATORES
+()
+
+### PRÉ-CONDIÇÕES 
+()
+
+### FLUXO PRINCIPAL
+()
+
+### FLUXOS ALTERNATIVOS
+()
+
+### ESTRUTURA DE DADOS
+()
+
+### REGRAS DE NEGÓCIO
+()
+
+
+
