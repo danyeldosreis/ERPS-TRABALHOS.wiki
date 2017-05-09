@@ -1,29 +1,48 @@
-### DESCRIÇÃO
+##DESCRIÇÃO
+
 Efetuar o cadastro de turmas no sistema
 
-### ATORES
-1. Secretária
+## ATORES
 
-### PRÉ-CONDIÇÕES
-1. Cadastro de curso
-2. Cadastro de Disciplina
+Secretária
 
-### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+## PRÉ-CONDIÇÕES
 
-### FLUXOS ALTERNATIVOS
-**{Fluxo alternativo)**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+Cadastro de curso
+Cadastro de disciplina
 
-### ESTRUTURA DE DADOS
-**{Estrutura 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+## FLUXO PRINCIPAL
 
-### REGRAS DE NEGÓCIO
-**(RN1)** {Regra de negócio 1)
+Usuário acessa o cadastro de turmas
+Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
+Usuário seleciona opção "INCLUIR"
+Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
+Usuário preenche todos os campos e clica em "SALVAR"
+Sistema valida as informações de acordo com as regras: RN1, RN2
+Sistema exibe mensagem de sucesso "Turma salva com sucesso"
+
+## FLUXOS ALTERNATIVOS
+
+### Nome da turma duplicado
+
+Sistema valida regra de negócio RN1
+Sistema exibe mensagem "Já existe turma com o mesmo nome"
+
+## ESTRUTURA DE DADOS
+
+### TURMA
+
+NOME
+TURNO
+CURSO
+DISCIPLINA
+ANO LETIVO
+
+## REGRAS DE NEGÓCIO
+
+(RN1) Validar o nome da turma
+
+* O sistema não deve permitir o cadastro de turma com um nome já existente
+(RN2) Validar a duplicidade de curso/ano/disciplina
+
+* O sistema deve permitir cadastro de uma única turma por ano para disciplina e curso
