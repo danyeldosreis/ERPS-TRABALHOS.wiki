@@ -32,11 +32,11 @@ Sistema exibe mensagem "Já existe turma com o mesmo nome"
 
 ### TURMA
 
-NOME
-TURNO
-CURSO
-DISCIPLINA
-ANO LETIVO
+1. NOME
+2. TURNO
+3. CURSO
+4. DISCIPLINA
+5. ANO LETIVO
 
 ## REGRAS DE NEGÓCIO
 
