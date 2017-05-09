@@ -1,9 +1,8 @@
 ### DESCRIÇÃO
-{Descrição}
+Efetuar o cadastro de turmas no sistema
 
 ### ATORES
-1. {Ator 1} 
-2. {Ator 2}
+1. Secretária
 
 ### PRÉ-CONDIÇÕES
 1. {Pré-condição 1}
