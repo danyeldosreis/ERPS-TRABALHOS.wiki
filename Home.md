@@ -2,10 +2,10 @@
 
 ## Cadastros
 
-* [Cadastrar disciplina]()
-* [Cadastrar professor]()
-* [Cadastrar aluno]()
-* [Cadastrar responsável]()
+* [Cadastrar disciplina](#)
+* [Cadastrar professor](#)
+* [Cadastrar aluno](#)
+* [Cadastrar responsável](#)
 * [Cadastrar turma](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-Turma)
 
 ## Acadêmico
