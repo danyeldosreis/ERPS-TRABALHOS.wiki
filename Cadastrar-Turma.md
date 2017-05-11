@@ -13,13 +13,13 @@ Cadastro de disciplina
 
 ## FLUXO PRINCIPAL
 
-Usuário acessa o cadastro de turmas
-Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
-Usuário seleciona opção "INCLUIR"
-Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
-Usuário preenche todos os campos e clica em "SALVAR"
-Sistema valida as informações de acordo com as regras: RN1, RN2
-Sistema exibe mensagem de sucesso "Turma salva com sucesso"
+* Usuário acessa o cadastro de turmas
+* Sistema exibe as turmas já cadastradas (exibir todos os campos do cadastro)
+* Usuário seleciona opção "INCLUIR"
+* Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, ANO, DISCIPLINA
+* Usuário preenche todos os campos e clica em "SALVAR"
+* Sistema valida as informações de acordo com as regras: RN1, RN2
+* Sistema exibe mensagem de sucesso "Turma salva com sucesso"
 
 ## FLUXOS ALTERNATIVOS
 
