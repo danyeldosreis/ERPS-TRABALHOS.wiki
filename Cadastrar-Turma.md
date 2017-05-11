@@ -1,4 +1,4 @@
-##DESCRIÇÃO
+## DESCRIÇÃO
 
 Efetuar o cadastro de turmas no sistema
 
@@ -25,8 +25,8 @@ Cadastro de disciplina
 
 ### Nome da turma duplicado
 
-Sistema valida regra de negócio RN1
-Sistema exibe mensagem "Já existe turma com o mesmo nome"
+* Sistema valida regra de negócio RN1
+* Sistema exibe mensagem "Já existe turma com o mesmo nome"
 
 ## ESTRUTURA DE DADOS
 
