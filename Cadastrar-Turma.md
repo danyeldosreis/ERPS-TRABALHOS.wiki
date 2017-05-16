@@ -8,8 +8,8 @@ Secretária
 
 ## PRÉ-CONDIÇÕES
 
-Cadastro de curso
-Cadastro de disciplina
+1. Cadastro de curso
+2. Cadastro de disciplina
 
 ## FLUXO PRINCIPAL
 
