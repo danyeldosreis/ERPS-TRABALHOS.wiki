@@ -10,7 +10,7 @@
 
 ## Acadêmico
 
-* Enturmar aluno
+* [Enturmar aluno](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Enturmar-Aluno)
 * Transferir aluno
 * Digitar notas das avaliações
 * Digitar notas dos trabalhos
