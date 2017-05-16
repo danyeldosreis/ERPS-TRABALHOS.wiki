@@ -4,8 +4,8 @@
 
 * [Cadastrar disciplina](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-disciplina)
 * [Cadastrar professor](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-Professor)
-* [Cadastrar aluno]()
-* [Cadastrar responsável]()
+* [Cadastrar aluno](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-Aluno)
+* [Cadastrar responsável](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-Respons%C3%A1vel)
 * [Cadastrar turma](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-Turma)
 
 ## Acadêmico
