@@ -1,10 +1,10 @@
 ## DESCRIÇÃO
 
-
+Efetuar cadastro das disciplinas no sistema
 
 ## ATORES
 
-
+Secretária
 
 ## PRÉ-CONDIÇÕES
 
