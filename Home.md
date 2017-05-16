@@ -3,7 +3,7 @@
 ## Cadastros
 
 * [Cadastrar disciplina](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-disciplina)
-* [Cadastrar professor]()
+* [Cadastrar professor](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-Professor)
 * [Cadastrar aluno]()
 * [Cadastrar responsável]()
 * [Cadastrar turma](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Cadastrar-Turma)
