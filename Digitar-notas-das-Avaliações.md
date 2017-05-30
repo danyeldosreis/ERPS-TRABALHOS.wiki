@@ -11,12 +11,12 @@
  - Cadastrar Disciplina
 
 ## FLUXO PRINCIPAL
- 1. Professor acessa a tela de notas de avaliações e trabalhos dos alunos
+ 1. Professor acessa a tela de notas de avaliações dos alunos
  2. Sistema mostra as turmas que o professor da aula
  3. Professor seleciona a turma desejada
  4. Professor seleciona o aluno desejado
  5. Professor adiciona nota do aluno 
- 6. Professor pode lançar datas para provas e trabalhos 
+ 6. Professor pode lançar datas para provas
  7. Professor salva as mudanças 
 
 ## FLUXOS ALTERNATIVOS
