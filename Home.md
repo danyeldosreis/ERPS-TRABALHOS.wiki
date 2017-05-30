@@ -13,7 +13,7 @@
 * [Enturmar aluno](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Enturmar-Aluno)
 * [Transferir aluno](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Transferir-Aluno)
 * [Digitar notas das avaliações](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Digitar-notas-das-Avalia%C3%A7%C3%B5es)
-* [Digitar notas dos trabalhos]()
+* [Digitar notas dos trabalhos](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Digitar-notas-dos-Trabalhos)
 * [Consultar notas]()
 * [Consultar agenda das avaliações]()
 * [Agendar avaliação]()
