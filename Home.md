@@ -15,8 +15,8 @@
 * [Digitar notas das avaliações](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Digitar-notas-das-Avalia%C3%A7%C3%B5es)
 * [Digitar notas dos trabalhos](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Digitar-notas-dos-Trabalhos)
 * [Consultar notas](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Consultar-Notas)
-* [Consultar agenda das avaliações]()
-* [Agendar avaliação]()
+* [Consultar agenda das avaliações](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Consultar-agenda-das-avalia%C3%A7%C3%B5es)
+* [Agendar avaliação](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Agendar-avalia%C3%A7%C3%A3o)
 
 ## Financeiro
 
