@@ -1,5 +1,5 @@
 ## DESCRIÇÃO
-Efetua a inclusão do aluno em uma turma.
+Efetua a mudança de turma.
 
 ## ATORE(S)
  - Secretária
@@ -15,23 +15,19 @@ Efetua a inclusão do aluno em uma turma.
  4. Sistema vai exibir alunos já enturmados naquela turma (se houver)
  5. Usuário seleciona consulta de alunos
  6. Sistema exibe tela de consulta de alunos daquele curso
- 7. Usuário seleciona aluno(s) a serem enturmados e clica no botão enturmar
- 8. Validar RN1 (Validar limite de alunos por turma)
- 9. Validar RN2 (Validar dependências da biblioteca)
- 10. Validar RN3 (Validar dependências financeiras)
- 11. Sistema fecha a tela de consulta de alunos
- 12. Sistema vai atualizar a tela de enturmação 13.Sistema atualiza o total de alunos matriculadosna qual o aluno será enturmado
- 13. Usuário seleciona o(s) aluno(s) a ser enturmado
- 14. Usuário clica em "ENTURMAR"
- 15. Sistema valida as informações de acordo com as regras: RN1
- 16. Sistema exibe mensagem de sucesso "Aluno(s) enturmado com sucesso"
+ 7. Usuário seleciona aluno a ser cancelado da enturmação anterior
+ 8. Usuário cancela as mensalidades vinculadas.
+ 9. [**Enturmar Aluno**](https://github.com/danyeldosreis/ERPS-TRABALHOS/wiki/Enturmar-Aluno)
+ 10. Usuário opcionalmente gerar as mensalidades do aluno para o ano todo.
+ 11. Usuário deve escolher se deseja imprimir o carnê do aluno ou se deve envia-lo por e-mail.
+ 
 
 ## FLUXOS ALTERNATIVOS
-Fluxo alternativo - Passo 8 (Validar limite de alunos por turma)
+Fluxo alternativo - Passo 10, Passo 11 (Gerar mensalidade)
 
- 1. Usuário seleciona mais alunos do que permitido no cadastro da turma
- 2. O sistema exibe mensagem "Limite de turma ultrapassado"
- 3. O sistema NÃO efetua enturmação
+ 1. Usuário seleciona se o aluno vai querer gerar as mensalidades
+ 2. O sistema mostra em tela a opção enviar o carnê por e-mail ou imprimir.
+ 3. O aluno pode não querer gerar as mensalidades.
 
 ## ESTRUTURA DE DADOS
 ENTURMACAO
@@ -40,11 +36,3 @@ ENTURMACAO
  3. DATA
  4. FUNCIONARIO
 
-## REGRAS DE NEGÓCIO
-(RN1) Validar limite de alunos por turma
- - Sistema deve consultar o limite de alunos por turma
- - Se o limite for ultrapassado, não permitir enturmação
-(RN2) Validar dependências da biblioteca
- - Sistema não deve permitir enturmação de alunos que possuem débitos na bibilioteca
-(RN3) Validar dependências financeiras
- - Sistema não deve permitir enturmação de alunos que possuem débitos financeiros
