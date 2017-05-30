@@ -30,7 +30,7 @@ Fluxo alternativo - Passo 10, Passo 11 (Gerar mensalidade)
  3. O aluno pode não querer gerar as mensalidades.
 
 ## ESTRUTURA DE DADOS
-ENTURMACAO
+MUDANÇA DE TURMA
  1. TURMA
  2. ALUNO
  3. DATA
